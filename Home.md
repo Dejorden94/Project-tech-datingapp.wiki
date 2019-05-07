@@ -1,1 +1,3 @@
-Welcome to the Project-tech-datingapp wiki!
+# Home
+
+## Welkom op de wiki van mijn dating app project! 
