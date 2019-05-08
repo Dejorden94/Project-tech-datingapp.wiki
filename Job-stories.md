@@ -7,10 +7,10 @@ Wanneer ik een profiel wil maken dan wil ik dat mijn gegevens worden opgeslagen 
 Wanneer ik iemand wil ontmoeten dan wil ik mijn interesses door kunnen geven zodat ik gepaste resultaten krijg.
 
 ## job story 3
-Wanneer ik een gepast iemand heb gevonden dan wil ik deze snel terug kunnen vinden zodat ik met deze persoon contact op kan nemen.
+Wanneer ik gematcht ben met een andere gebruiker dan wil ik deze snel terug kunnen vinden zodat ik met deze persoon kan praten.
 
-## job story 4 
-Wanneer ik geen resultaten heb dan wil ik resultaten krijgen zodat ik een persoon kan vinden die bij mij past.
+## job story 4
+Wanneer ik met andere gebruikers wil spreken dan wil ik gebruikers voorgesteld krijgen zodat ik nieuwe gesprekken kan beginnen.
 
 ## job story 5
 Wanneer ik geen interesse (meer) heb in een persoon dan wil ik deze kunnen verwijderen.
@@ -23,3 +23,6 @@ Wanneer ik in een ander gebied zit dan wil ik dat de app gebruikers in de buurt 
 
 ## job story 8
 Wanneer ik interesse heb in iemand dan wil ik meer van mijn profiel kunnen weergeven zodat de persoon meer over mij kan leren.
+
+## job story 9
+Wanneer ik mijn profiel wil aanpassen dan wil ik een aparte pagina zien met mijn huidige gegevens zo dat ik en geselecteerd content kan toevoegen en verwijderen.
