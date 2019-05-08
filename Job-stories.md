@@ -23,6 +23,3 @@ Wanneer ik in een ander gebied zit dan wil ik dat de app gebruikers in de buurt 
 
 ## job story 8
 Wanneer ik interesse heb in iemand dan wil ik meer van mijn profiel kunnen weergeven zodat de persoon meer over mij kan leren.
-
-## job story 9
-Wanneer ik een match zoek dan wil ik een overzicht met alle mogelijke matches zien zodat ik een gesprek kan beginnen.
