@@ -1,4 +1,4 @@
-# Style/Moodboard
+# Style
 
 Wat veel terug komt bij de stijlen van dating apps is basis kleuren en een witte achtergrond, ook staat de foto van de gebruikers centraal. 
 
