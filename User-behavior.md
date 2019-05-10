@@ -10,4 +10,5 @@ Vrouwen houden meer van kwaliteit en kiezen hun partner juist voorzichtiger. Vro
 **Eerste bericht**
 
 Vrouwen sturen 21% van de tijd het eerste berichtje. Mannen doen dit 7% van de tijd.
+
 [Bron: businessinsider](https://www.businessinsider.com/dating-apps-men-women-behave-differently-2018-6/?international=true&r=US&IR=T)
