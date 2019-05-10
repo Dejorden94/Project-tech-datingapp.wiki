@@ -1,4 +1,7 @@
 # User behavior
+
+![Meiden die samen naar hun telefoon kijken](https://amp.businessinsider.com/images/5b11aed51ae66228008b4a44-960-720.jpg)
+
 **Mannen**:
 Volgens Dawoon  Kang (cofounder van de dating app coffee meets bagel) Houden mannen van kwantiteit.
 Mannen vinden het leuk om door verschillende profielen van vrouwen te gaan. 
