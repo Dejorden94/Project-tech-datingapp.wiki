@@ -26,3 +26,6 @@ Wanneer ik interesse heb in iemand dan wil ik meer van mijn profiel kunnen weerg
 
 ## job story 9
 Wanneer ik mijn profiel wil aanpassen dan wil ik een aparte pagina zien met mijn huidige gegevens zo dat ik en geselecteerd content kan toevoegen en verwijderen.
+
+## job story 10
+Wanneer ik iemand heb gevonden waar mee ik kan praten dan wil ik kunnen schrijven zodat ik een gesprek kan voeren.
