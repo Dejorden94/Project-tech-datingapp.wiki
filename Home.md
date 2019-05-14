@@ -8,3 +8,5 @@
 * [Style](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Style-Moodboard)
 * [Job stories](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Job-stories)
 * [Ideation](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Ideation)
+* [Wireflow](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Wireflow)
+* [Wireframe](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Wireframes)
