@@ -5,7 +5,7 @@
 ### Inhoud
 
 * [Analyse dating site](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Competitive-analyse)
-* [Style](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Style-Moodboard)
+* [Style](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Style)
 * [Job stories](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Job-stories)
 * [Ideation](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Ideation-research)
 * [Wireflow](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Wireflow)
