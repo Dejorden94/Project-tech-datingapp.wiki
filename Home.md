@@ -17,8 +17,8 @@
 Hooked is een dating app die is ontwikkeld voor mensen die graag mensen willen leren kennen en niet eerst een zee aan foto’s willen beoordelen.
 Tijdens het maken van een profiel wordt jou gevraagd wat jou interesses zijn en wat kenmerken zijn van jou, hierna wordt gevraagd wat jij zoekt in een partner. Op basis hiervan worden matches gemaakt, je kan na het maken van een profiel dus gelijk met mensen praten.
 
-(Afbeelding) 
+![Afbeelding match overzicht](https://github.com/Dejorden94/Project-tech-datingapp/blob/master/Project_tech/Schermen/schermen/schermen_app_Matche_overzicht.jpg)
 
 Elke gebruiker kiest een afbeelding die een eerste indruk neerzet, voor de rest kan iemand wel een volledig profiel maken (meerdere foto’s, beschrijving over jezelf, interesses,  muziek interesses, enz) alleen kiest de gebruiker zelf wanneer hij/zij dit aan de andere persoon laat zien.
 
-(Afbeelding)
+![Afbeelding interesses toevoegen](https://github.com/Dejorden94/Project-tech-datingapp/blob/master/Project_tech/Schermen/schermen/schermen_app_interesses.jpg)
