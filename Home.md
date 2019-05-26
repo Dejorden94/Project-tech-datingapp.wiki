@@ -1,6 +1,6 @@
 # Home
 
-## Welkom op de wiki van Hooked! ![App icoon hooked](https://github.com/Dejorden94/Project-tech-datingapp/blob/master/Project_tech/Schermen/schermen/icoon_icon.png =150x)
+## Welkom op de wiki van Hooked! ![App icoon hooked](https://github.com/Dejorden94/Project-tech-datingapp/blob/master/Project_tech/Schermen/schermen/icoon_icon.png =150px)
 
 ### Inhoud
 
