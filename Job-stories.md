@@ -1,5 +1,10 @@
 # Job stories
 
+## Gekozen job story
+
+### job story 3
+Wanneer ik gematcht ben met een andere gebruiker dan wil ik deze snel terug kunnen vinden zodat ik met deze persoon kan praten.
+
 ## Job story 1
 Wanneer ik een profiel wil maken dan wil ik dat mijn gegevens worden opgeslagen zodat ik niet steeds opnieuw mijn gegevens hoef in te voeren.
 
