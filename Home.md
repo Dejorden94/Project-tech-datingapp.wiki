@@ -14,6 +14,7 @@
 * [Wireframe](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Wireframes)
 * [Site map](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Site-map)
 * [Technisch onderzoek](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Technisch-onderzoek)
+* [Usability test](https://github.com/Dejorden94/Project-tech-datingapp/wiki/Usability-test)
 
 ### Inleiding
 
