@@ -1,6 +1,6 @@
 # Home
 
-<img src="https://github.com/Dejorden94/Project-tech-datingapp/blob/master/Project_tech/Schermen/schermen/icoon_icon.png" width="10%">
+<img src="https://github.com/Dejorden94/Project-tech-datingapp/blob/master/Project_tech/Schermen/schermen/icoon_icon.png" width="20%">
 
 ## Welkom op de wiki van Hooked! 
 
